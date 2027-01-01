@@ -1,0 +1,14 @@
+{
+  "name": "race-game",
+  "version": "1.0.0",
+  "description": "3D open-wheel racing game — Capacitor Android wrapper",
+  "main": "index.html",
+  "scripts": {
+    "android": "npx cap add android",
+    "copy": "npx cap copy"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/core": "^6.1.0"
+  }
+}
