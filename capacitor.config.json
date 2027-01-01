@@ -1,7 +1,7 @@
 {
   "appId": "com.gemcreator.racegame",
   "appName": "Race Game",
-  "webDir": ".",
+  "webDir": "www",
   "bundledWebRuntime": true,
   "webEngine": "webview"
 }
